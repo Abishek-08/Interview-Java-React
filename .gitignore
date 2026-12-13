@@ -1,2 +1,11 @@
-.metadata\
-.sonarlint\
+.metadata/
+.sonarlint/
+
+# Eclipse project metadata
+.settings/
+.project
+.classpath
+
+# Java build output
+bin/
+*.class
